@@ -6,6 +6,9 @@ import * as W from './as3d-mundo.js';
 import * as P from './as3d-piezas.js';
 import { ETAPAS, S, HG, T_SALIDA, T_PUERTO0, N_PUERTO, G, CARGAS, compilar, estado, posEn, evaluar, ss, lerp, perfil, clamp01 } from './as3d-guiones.js';
 export { ETAPAS };
+const EN = document.documentElement.lang === 'en';
+const TX = ETAPAS.map(e => EN ? e.en : e);
+const UI = EN ? { titulo: 'AutoStore installation anatomy', etapa: 'Stage', de: 'of' } : { titulo: 'Anatomía de una instalación AutoStore', etapa: 'Etapa', de: 'de' };
 
 const { R } = P;
 const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -369,13 +372,13 @@ export function iniciarAnatomiaAutoStore(root) {
 
   const botones = ETAPAS.map((e, i) => {
     const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button'; b.className = 'as3d-step'; b.style.setProperty('--c', e.c);
-    b.innerHTML = `<span class="as3d-num" aria-hidden="true">${i + 1}</span><span class="as3d-txt"><strong>${e.n}</strong><span>${e.f}</span><i class="as3d-bar"></i></span>`;
+    b.innerHTML = `<span class="as3d-num" aria-hidden="true">${i + 1}</span><span class="as3d-txt"><strong>${TX[i].n}</strong><span>${TX[i].f}</span><i class="as3d-bar"></i></span>`;
     b.addEventListener('click', () => irA(i)); li.append(b); lista.append(li); return b;
   });
   replay?.addEventListener('click', () => irA(0));
   function irA(i) { T = S[i]; snap = true; paso(0); }
   function marcar(et, prog) {
-    if (et !== etapa) { etapa = et; botones.forEach((b, i) => i === et ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current')); canvas.setAttribute('aria-label', `Anatomía de una instalación AutoStore. Etapa ${et + 1} de ${ETAPAS.length}: ${ETAPAS[et].n}. ${ETAPAS[et].f}`); }
+    if (et !== etapa) { etapa = et; botones.forEach((b, i) => i === et ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current')); canvas.setAttribute('aria-label', `${UI.titulo}. ${UI.etapa} ${et + 1} ${UI.de} ${ETAPAS.length}: ${TX[et].n}. ${TX[et].f}`); }
     botones[et].style.setProperty('--p', (prog * 100).toFixed(1) + '%');
   }
   function ajustar() {
