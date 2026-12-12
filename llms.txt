@@ -1,0 +1,19 @@
+# Menbax
+
+> Menbax es un grupo empresarial especializado en instalación e ingeniería intralogística en México. Apoya a integradores nacionales e internacionales con cuadrillas, supervisión y equipo para instalar proyectos de automatización de almacenes, con experiencia en transportadores y sortation desde 2018.
+
+Menbax trabaja por lote o por cuadrilla, bajo la dirección técnica del proveedor del sistema y conforme al layout aprobado. El commissioning y el standby support se ofrecen como servicios adicionales. Contacto comercial: ventas@menbax.com (único canal).
+
+## Servicios
+
+- [Servicios](https://vaisork.github.io/menbax-web/servicios.html): personal mecánico y eléctrico, control y automatización (PLC, HMI y sensores), armado de tableros e integración eléctrica, compras y gestión de materiales, gestión de proyectos y supervisión técnica, y seguridad (personal con constancias DC-3, formación documentada por instructores DC-5 de la STPS).
+
+## Tecnologías
+
+- [Instalación AutoStore](https://vaisork.github.io/menbax-web/tecnologias/almacenamiento.html): ensamble y nivelación de la rejilla, puertos de operación, muros de servicio, infraestructura de carga y subida de robots.
+- [Instalación de sortation robótico](https://vaisork.github.io/menbax-web/tecnologias/sortation.html): estructura modular de pista, superficie de rodamiento, estaciones de inducción y de carga, y verificación del recorrido antes del commissioning (sistemas tipo T-Sort).
+- [Instalación de transportadores](https://vaisork.github.io/menbax-web/tecnologias/transportadores.html): tramos rectos, curvas, espirales, declinados, acumulación MDR, líneas suspendidas, plataformas y mezzanine.
+
+## Sitio
+
+- [Inicio](https://vaisork.github.io/menbax-web/): quiénes somos, método de trabajo y contacto.
