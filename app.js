@@ -19,12 +19,27 @@
     'Sortation': ['circle-check', 'Montaje y verificación de sistemas de clasificación.'],
     'Transportadores': ['arrow-right', 'Líneas, curvas, elevación y espirales.']
   };
+  const EN = document.documentElement.lang === 'en';
+  const descriptionsEN = {
+    'Mechanical and electrical crews': ['tools', 'Technical crews for assembly, installation and maintenance.'],
+    'Controls and commissioning': ['sliders', 'Signal verification and support during start-up.'],
+    'Panel assembly and electrical integration': ['zap', 'Panels for conveyors and automation, with integration testing.'],
+    'Procurement and material management': ['package', 'Components, delivery logistics and supplier management.'],
+    'Project management and technical supervision': ['clipboard', 'Technical coordination, planning and on-site follow-up.'],
+    'Safety': ['shield-check', 'Risk assessment, permits and occupational safety supervision.'],
+    'AutoStore': ['layers', 'Coordinated installation for cube storage systems.'],
+    'Sortation': ['circle-check', 'Assembly and verification of sorting systems.'],
+    'Conveyors': ['arrow-right', 'Lines, curves, lifts and spirals.']
+  };
+  const ui = EN
+    ? { open: 'Open menu', close: 'Close menu', services: 'Service specialties', systems: 'Intralogistics systems', fallback: 'Learn about this Menbax capability.' }
+    : { open: 'Abrir menú', close: 'Cerrar menú', services: 'Especialidades de servicio', systems: 'Sistemas intralogísticos', fallback: 'Conoce esta capacidad de Menbax.' };
   const iconRoot = document.querySelector('.brand img').getAttribute('src').replace('logo-menbax-original.jpg', 'icons.svg');
 
   document.querySelectorAll('.dropdown').forEach(menu => {
-    menu.setAttribute('aria-label', menu.id.startsWith('servicios') ? 'Especialidades de servicio' : 'Sistemas intralogísticos');
+    menu.setAttribute('aria-label', menu.id.startsWith('servicios') ? ui.services : ui.systems);
     menu.querySelectorAll('a').forEach(link => {
-      const [icon, description] = descriptions[link.textContent.trim()] || ['crosshair', 'Conoce esta capacidad de Menbax.'];
+      const [icon, description] = (EN ? descriptionsEN : descriptions)[link.textContent.trim()] || ['crosshair', ui.fallback];
       link.innerHTML = `<svg aria-hidden="true"><use href="${iconRoot}#${icon}"></use></svg><strong>${link.textContent.trim()}</strong><small>${description}</small>`;
     });
   });
@@ -47,7 +62,7 @@
     nav.classList.remove('open');
     header.classList.remove('menu-open');
     menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Abrir menú');
+    menuButton.setAttribute('aria-label', ui.open);
     document.body.classList.remove('menu-active');
     closeSubmenus();
     if (restoreFocus) menuButton.focus();
@@ -59,7 +74,7 @@
       header.classList.toggle('menu-open', !open);
       document.body.classList.toggle('menu-active', !open);
       menuButton.setAttribute('aria-expanded', String(!open));
-      menuButton.setAttribute('aria-label', open ? 'Abrir menú' : 'Cerrar menú');
+      menuButton.setAttribute('aria-label', open ? ui.open : ui.close);
       if (!open) nav.querySelector('.nav-trigger')?.focus();
       else closeSubmenus();
     });

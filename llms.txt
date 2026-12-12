@@ -1,0 +1,39 @@
+# Menbax
+
+> Menbax es un grupo empresarial especializado en instalación e ingeniería intralogística en México. Apoya a integradores nacionales e internacionales con cuadrillas, supervisión y equipo para instalar proyectos de automatización de almacenes, con experiencia en transportadores y sortation desde 2018.
+
+Menbax trabaja por lote o por cuadrilla, bajo la dirección técnica del proveedor del sistema y conforme al layout aprobado. El commissioning y el standby support se ofrecen como servicios adicionales. Contacto comercial: ventas@menbax.com (único canal).
+
+## Servicios
+
+- [Servicios](https://vaisork.github.io/menbax-web/servicios.html): personal mecánico y eléctrico, control y automatización (PLC, HMI y sensores), armado de tableros e integración eléctrica, compras y gestión de materiales, gestión de proyectos y supervisión técnica, y seguridad (personal con constancias DC-3, formación documentada por instructores DC-5 de la STPS).
+
+## Tecnologías
+
+- [Instalación AutoStore](https://vaisork.github.io/menbax-web/tecnologias/almacenamiento.html): ensamble y nivelación de la rejilla, puertos de operación, muros de servicio, infraestructura de carga y subida de robots.
+- [Instalación de sortation robótico](https://vaisork.github.io/menbax-web/tecnologias/sortation.html): estructura modular de pista, superficie de rodamiento, estaciones de inducción y de carga, y verificación del recorrido antes del commissioning (sistemas tipo T-Sort).
+- [Instalación de transportadores](https://vaisork.github.io/menbax-web/tecnologias/transportadores.html): tramos rectos, curvas, espirales, declinados, acumulación MDR, líneas suspendidas, plataformas y mezzanine.
+
+## Sitio
+
+- [Inicio](https://vaisork.github.io/menbax-web/): quiénes somos, método de trabajo y contacto.
+
+## English
+
+> Menbax is a group specialized in intralogistics installation and engineering in Mexico. It supports national and international integrators with crews, supervision and equipment to install warehouse automation projects, with experience in conveyors and sortation since 2018. Work is done by batch or by crew, under the technical direction of the system supplier and per the approved layout. Commissioning and standby support are additional services. Commercial contact: ventas@menbax.com (only channel).
+
+- [Home](https://vaisork.github.io/menbax-web/en/): who we are, method and contact.
+- [Installation services](https://vaisork.github.io/menbax-web/en/servicios.html): mechanical and electrical crews, controls and automation (PLC, HMI, sensors), panel assembly and electrical integration, procurement and material management, project management and technical supervision, and safety.
+- [AutoStore installation](https://vaisork.github.io/menbax-web/en/tecnologias/almacenamiento.html): grid assembly and leveling, operator ports, service walls, charging infrastructure and robot loading.
+- [Robotic sortation installation](https://vaisork.github.io/menbax-web/en/tecnologias/sortation.html): modular track structure, running surface, induction and charging stations, and route verification before commissioning (T-Sort-type systems).
+- [Conveyor installation](https://vaisork.github.io/menbax-web/en/tecnologias/transportadores.html): straight sections, curves, spirals, inclines and declines, MDR accumulation, suspended lines, platforms and mezzanine.
+
+## 中文
+
+> Menbax 是专注于墨西哥内部物流系统安装与工程的团队，为国内外系统集成商提供施工班组、现场监督与设备，协助安装仓储自动化项目，自 2018 年起积累了输送机与分拣系统的安装经验。工作按批次或按班组开展，在系统供应商的技术指导下，依据已批准的布局施工。调试与待命支持为附加服务。商务联系：ventas@menbax.com（唯一渠道）。
+
+- [首页](https://vaisork.github.io/menbax-web/zh/): 公司简介、工作方法与联系方式。
+- [安装服务](https://vaisork.github.io/menbax-web/zh/servicios.html): 机械与电气班组、控制与自动化（PLC、HMI、传感器）、电控柜装配与电气集成、采购与物料管理、项目管理与技术监督、安全。
+- [AutoStore 安装](https://vaisork.github.io/menbax-web/zh/tecnologias/almacenamiento.html): 网格装配与调平、操作员端口、检修墙、充电设施与机器人上网格。
+- [机器人分拣系统安装](https://vaisork.github.io/menbax-web/zh/tecnologias/sortation.html): 模块化轨道结构、行走面、供件站与充电站，以及调试前的路线验证（T-Sort 类系统）。
+- [输送机安装](https://vaisork.github.io/menbax-web/zh/tecnologias/transportadores.html): 直线段、弯道、螺旋段、上下坡段、MDR 积放、悬挂线、平台与夹层。

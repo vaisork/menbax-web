@@ -5,12 +5,16 @@ import { Tecnico, POSES } from './an3d-tecnico.js';
 import * as W from './an3d-mundo.js';
 
 export const ETAPAS = [
-  { n: 'Patas y soportería', f: 'Se trazan, nivelan y anclan las patas al piso.', c: '#5B6B80', d: 6 },
-  { n: 'Equipo', f: 'Tramos, curva y espiral se asientan sobre su soportería.', c: '#1F5FA8', d: 11 },
-  { n: 'Eléctrico', f: 'Charola, cableado desde los motores y tablero.', c: '#9A6700', d: 8 },
-  { n: 'Control', f: 'Sensores, PLC y HMI conectados y probados.', c: '#0B7A5E', d: 6.5 },
-  { n: 'Operación', f: 'Las cajas circulan y los indicadores confirman el estado.', c: '#2E7D32', d: 9 },
+  { n: 'Patas y soportería', f: 'Se trazan, nivelan y anclan las patas al piso.', en: { n: 'Legs and supports', f: 'Legs are laid out, leveled and anchored to the floor.' }, zh: { n: '支腿与支架', f: '放样、调平并将支腿锚固到地面。' }, c: '#5B6B80', d: 6 },
+  { n: 'Equipo', f: 'Tramos, curva y espiral se asientan sobre su soportería.', en: { n: 'Equipment', f: 'Sections, curve and spiral are set on their supports.' }, zh: { n: '设备', f: '输送段、弯道和螺旋段安放到支架上。' }, c: '#1F5FA8', d: 11 },
+  { n: 'Eléctrico', f: 'Charola, cableado desde los motores y tablero.', en: { n: 'Electrical', f: 'Cable tray, wiring from the motors and panel.' }, zh: { n: '电气', f: '电缆桥架，以及从电机和电控柜出发的布线。' }, c: '#9A6700', d: 8 },
+  { n: 'Control', f: 'Sensores, PLC y HMI conectados y probados.', en: { n: 'Controls', f: 'Sensors, PLC and HMI connected and tested.' }, zh: { n: '控制', f: '传感器、PLC 和 HMI 完成连接并通过测试。' }, c: '#0B7A5E', d: 6.5 },
+  { n: 'Operación', f: 'Las cajas circulan y los indicadores confirman el estado.', en: { n: 'Operation', f: 'Boxes circulate and indicators confirm status.' }, zh: { n: '运行', f: '箱体循环输送，指示灯确认运行状态。' }, c: '#2E7D32', d: 9 },
 ];
+const LG = document.documentElement.lang.slice(0, 2); // es | en | zh
+const EN = LG === 'en';
+const TX = ETAPAS.map(e => e[LG] || e);
+const UI = LG === 'zh' ? { titulo: '输送机安装全流程解析', etapa: '阶段', de: '/' } : EN ? { titulo: 'Conveyor installation anatomy', etapa: 'Stage', de: 'of' } : { titulo: 'Anatomía de una instalación de transportadores', etapa: 'Etapa', de: 'de' };
 const S = []; ETAPAS.reduce((a, e) => (S.push(a), a + e.d), 0); // inicio de cada etapa: 0, 6, 17, 25, 31.5
 const clamp01 = v => Math.max(0, Math.min(1, v));
 const ss = (t, a, b) => { const u = clamp01((t - a) / (b - a)); return u * u * (3 - 2 * u); };
@@ -280,13 +284,13 @@ export function iniciarAnatomia3D(root) {
 
   const botones = ETAPAS.map((e, i) => {
     const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button'; b.className = 'an3d-step'; b.style.setProperty('--c', e.c);
-    b.innerHTML = `<span class="an3d-num" aria-hidden="true">${i + 1}</span><span class="an3d-txt"><strong>${e.n}</strong><span>${e.f}</span><i class="an3d-bar"></i></span>`;
+    b.innerHTML = `<span class="an3d-num" aria-hidden="true">${i + 1}</span><span class="an3d-txt"><strong>${TX[i].n}</strong><span>${TX[i].f}</span><i class="an3d-bar"></i></span>`;
     b.addEventListener('click', () => irA(i)); li.append(b); lista.append(li); return b;
   });
   replay?.addEventListener('click', () => irA(0));
   function irA(i) { T = S[i]; snap = true; paso(0); }
   function marcar(et, prog) {
-    if (et !== etapa) { etapa = et; botones.forEach((b, i) => i === et ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current')); canvas.setAttribute('aria-label', `Anatomía de una instalación de transportadores. Etapa ${et + 1} de 5: ${ETAPAS[et].n}. ${ETAPAS[et].f}`); }
+    if (et !== etapa) { etapa = et; botones.forEach((b, i) => i === et ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current')); canvas.setAttribute('aria-label', `${UI.titulo}. ${UI.etapa} ${et + 1} ${UI.de} 5: ${TX[et].n}. ${TX[et].f}`); }
     botones[et].style.setProperty('--p', (prog * 100).toFixed(1) + '%');
   }
   function ajustar() {
