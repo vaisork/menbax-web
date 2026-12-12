@@ -2,18 +2,18 @@
 import { POSES } from './as3d-tecnico.js';
 
 export const ETAPAS = [
-  { n: 'Piso y trazo', f: 'Se revisa el nivel del piso y se marcan los ejes de la rejilla.', c: '#5B6B80', d: 5 },
-  { n: 'Base', f: 'Placas niveladas y ancladas al piso en cada eje.', c: '#6B7A90', d: 5 },
-  { n: 'Columnas', f: 'Se levantan las columnas por secciones, con sus arriostres.', c: '#1F5FA8', d: 7 },
-  { n: 'Mezzanine', f: 'Plataforma de servicio con escalera y barandal.', c: '#D99A06', d: 7 },
-  { n: 'Rejilla superior', f: 'Rieles en cuadrícula alineados sobre las columnas.', c: '#1F5FA8', d: 6 },
-  { n: 'Cerramiento', f: 'Paneles laterales y muro de servicio alrededor de la rejilla.', c: '#5B6B80', d: 5 },
-  { n: 'Cubiertas exteriores', f: 'Paneles de fachada que visten el sistema.', c: '#2F4562', d: 6 },
-  { n: 'Puertos y carga', f: 'Puerto de operación y estaciones de carga en el borde.', c: '#0F9D7A', d: 6 },
-  { n: 'Eléctrico y red', f: 'Charola, alimentación a cargadores y puertos, y gabinete de control.', c: '#D99A06', d: 6 },
-  { n: 'Robots', f: 'La grúa sube los robots a la rejilla por la zona de entrada.', c: '#D7262E', d: 14 },
-  { n: 'Contenedores', f: 'Se ingresan por el puerto y los robots los almacenan en su celda.', c: '#7D8794', d: 17 },
-  { n: 'Operación', f: 'Los robots surten contenedores al puerto y el operador despacha.', c: '#2E7D32', d: 17.5 },
+  { n: 'Piso y trazo', f: 'Se revisa el nivel del piso y se marcan los ejes de la rejilla.', en: { n: 'Floor and layout', f: 'Floor level is checked and the grid axes are marked.' }, zh: { n: '地面与放样', f: '检查地面水平并标出网格轴线。' }, c: '#5B6B80', d: 5 },
+  { n: 'Base', f: 'Placas niveladas y ancladas al piso en cada eje.', en: { n: 'Base', f: 'Plates leveled and anchored to the floor at each axis.' }, zh: { n: '底座', f: '在每条轴线上调平底板并锚固到地面。' }, c: '#6B7A90', d: 5 },
+  { n: 'Columnas', f: 'Se levantan las columnas por secciones, con sus arriostres.', en: { n: 'Columns', f: 'Columns are erected in sections, with their bracing.' }, zh: { n: '立柱', f: '分段竖立立柱，并安装斜撑。' }, c: '#1F5FA8', d: 7 },
+  { n: 'Mezzanine', f: 'Plataforma de servicio con escalera y barandal.', en: { n: 'Mezzanine', f: 'Service platform with stairs and railing.' }, zh: { n: '夹层', f: '带楼梯和护栏的检修平台。' }, c: '#D99A06', d: 7 },
+  { n: 'Rejilla superior', f: 'Rieles en cuadrícula alineados sobre las columnas.', en: { n: 'Top grid', f: 'Grid rails aligned on top of the columns.' }, zh: { n: '顶部网格', f: '在立柱顶部对齐安装网格导轨。' }, c: '#1F5FA8', d: 6 },
+  { n: 'Cerramiento', f: 'Paneles laterales y muro de servicio alrededor de la rejilla.', en: { n: 'Enclosure', f: 'Side panels and service wall around the grid.' }, zh: { n: '围护', f: '在网格周围安装侧板和检修墙。' }, c: '#5B6B80', d: 5 },
+  { n: 'Cubiertas exteriores', f: 'Paneles de fachada que visten el sistema.', en: { n: 'Exterior cladding', f: 'Façade panels that clad the system.' }, zh: { n: '外饰面板', f: '为系统安装外立面板。' }, c: '#2F4562', d: 6 },
+  { n: 'Puertos y carga', f: 'Puerto de operación y estaciones de carga en el borde.', en: { n: 'Ports and charging', f: 'Operator port and charging stations at the edge.' }, zh: { n: '端口与充电', f: '在边缘安装操作员端口和充电站。' }, c: '#0F9D7A', d: 6 },
+  { n: 'Eléctrico y red', f: 'Charola, alimentación a cargadores y puertos, y gabinete de control.', en: { n: 'Electrical and network', f: 'Cable tray, power to chargers and ports, and control cabinet.' }, zh: { n: '电气与网络', f: '电缆桥架、充电器与端口供电，以及控制柜。' }, c: '#D99A06', d: 6 },
+  { n: 'Robots', f: 'La grúa sube los robots a la rejilla por la zona de entrada.', en: { n: 'Robots', f: 'The crane lifts the robots onto the grid at the entry zone.' }, zh: { n: '机器人', f: '起重机在入口区将机器人吊上网格。' }, c: '#D7262E', d: 14 },
+  { n: 'Contenedores', f: 'Se ingresan por el puerto y los robots los almacenan en su celda.', en: { n: 'Containers', f: 'They enter through the port and robots store them in their cell.' }, zh: { n: '料箱', f: '料箱经端口进入，机器人将其存入各自的储位。' }, c: '#7D8794', d: 17 },
+  { n: 'Operación', f: 'Los robots surten contenedores al puerto y el operador despacha.', en: { n: 'Operation', f: 'Robots deliver containers to the port and the operator dispatches.' }, zh: { n: '运行', f: '机器人将料箱送至端口，操作员发货。' }, c: '#2E7D32', d: 17.5 },
 ];
 export const S = []; ETAPAS.reduce((a, e) => (S.push(a), a + e.d), 0); // 0 5 10 17 24 30 35 41 47 53 67 84
 export const HG = 5.38, T_SALIDA = S[10] + .2; // los técnicos de instalación salen antes de cargar contenedores; en operación solo queda el operador
