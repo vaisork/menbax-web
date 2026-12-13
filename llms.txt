@@ -20,7 +20,7 @@ Menbax trabaja por lote o por cuadrilla, bajo la dirección técnica del proveed
 
 ## English
 
-> Menbax is a group specialized in intralogistics installation and engineering in Mexico. It supports national and international integrators with crews, supervision and equipment to install warehouse automation projects, with experience in conveyors and sortation since 2018. Work is done by batch or by crew, under the technical direction of the system supplier and per the approved layout. Commissioning and standby support are additional services. Commercial contact: ventas@menbax.com (only channel).
+> Menbax is a group specialized in intralogistics installation and engineering in Mexico. It supports system integrators from China, the United States and Mexico with crews, supervision and equipment to install warehouse automation projects, with experience in conveyors and sortation since 2018. Work is done by batch or by crew, under the technical direction of the system supplier and per the approved layout. Commissioning and standby support are additional services. Commercial contact: ventas@menbax.com (only channel).
 
 - [Home](https://vaisork.github.io/menbax-web/en/): who we are, method and contact.
 - [Installation services](https://vaisork.github.io/menbax-web/en/servicios.html): mechanical and electrical crews, controls and automation (PLC, HMI, sensors), panel assembly and electrical integration, procurement and material management, project management and technical supervision, and safety.
@@ -30,10 +30,10 @@ Menbax trabaja por lote o por cuadrilla, bajo la dirección técnica del proveed
 
 ## 中文
 
-> Menbax 是专注于墨西哥内部物流系统安装与工程的团队，为国内外系统集成商提供施工班组、现场监督与设备，协助安装仓储自动化项目，自 2018 年起积累了输送机与分拣系统的安装经验。工作按批次或按班组开展，在系统供应商的技术指导下，依据已批准的布局施工。调试与待命支持为附加服务。商务联系：ventas@menbax.com（唯一渠道）。
+> Menbax 是墨西哥的物流自动化安装服务商，为中国、美国及墨西哥本地系统集成商提供施工班组、现场监督与设备，协助安装仓储自动化项目，自 2018 年起积累了输送机与分拣系统的安装经验。工作按批次或按班组开展，在系统供应商的技术指导下，依据已批准的布局施工。调试与驻场支持为附加服务。商务联系：ventas@menbax.com（唯一渠道）。
 
 - [首页](https://vaisork.github.io/menbax-web/zh/): 公司简介、工作方法与联系方式。
 - [安装服务](https://vaisork.github.io/menbax-web/zh/servicios.html): 机械与电气班组、控制与自动化（PLC、HMI、传感器）、电控柜装配与电气集成、采购与物料管理、项目管理与技术监督、安全。
 - [AutoStore 安装](https://vaisork.github.io/menbax-web/zh/tecnologias/almacenamiento.html): 网格装配与调平、操作员端口、检修墙、充电设施与机器人上网格。
 - [机器人分拣系统安装](https://vaisork.github.io/menbax-web/zh/tecnologias/sortation.html): 模块化轨道结构、行走面、供件站与充电站，以及调试前的路线验证（T-Sort 类系统）。
-- [输送机安装](https://vaisork.github.io/menbax-web/zh/tecnologias/transportadores.html): 直线段、弯道、螺旋段、上下坡段、MDR 积放、悬挂线、平台与夹层。
+- [输送线安装](https://vaisork.github.io/menbax-web/zh/tecnologias/transportadores.html): 直线段、弯道、螺旋段、上下坡段、MDR 积放、悬挂线、平台与夹层。
